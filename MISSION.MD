@@ -1,0 +1,1 @@
+ghostagent - App to help actors using AI assistant to discover opportunities, manage materials, draft outreach messages, identify new contacts, measure career progress.
